@@ -21,9 +21,27 @@ The program defines a class `Demo` with:
    - Create an instance of the `Demo` class.
    - Delete the object using the `del` keyword.
 ## Program
-Add code Here
+~~~
+class Demo:
+    def __init__(self):
+        print("Hello World!")
+
+    def __del__(self):
+        print("Hello from the __del__ method.")
+
+# Create and delete the object
+obj = Demo()
+del obj
+
+~~~
 
 ## 🧪 Output
 
+<img width="768" height="137" alt="image" src="https://github.com/user-attachments/assets/efe31627-037b-4900-bc20-ec120b496596" />
+
+
 ## Result
+
+<img width="768" height="137" alt="image" src="https://github.com/user-attachments/assets/7d964015-43fe-4332-9373-c2deaf338ffd" />
+
 
