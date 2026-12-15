@@ -42,6 +42,6 @@ del obj
 
 ## Result
 
-<img width="768" height="137" alt="image" src="https://github.com/user-attachments/assets/7d964015-43fe-4332-9373-c2deaf338ffd" />
+Thus the program demonstrates how to implement a destructor in Python using a simple class has been executed successfully.
 
 
